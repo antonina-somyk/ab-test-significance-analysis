@@ -15,4 +15,4 @@ Statistical significance of A/B test results, calculated in Python and visualize
 
 ## Links
 - [Notebook](Portfolio_Project_2.ipynb)
-- [Tableau dashboard]((https://public.tableau.com/views/ABtestsignificance/ABtest?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+- [Tableau dashboard](https://public.tableau.com/views/ABtestsignificance/ABtest?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
