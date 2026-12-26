@@ -39,5 +39,5 @@ Statistical significance of A/B test results, calculated in Python and visualize
 
 ## Посилання
 - [Блокнот](Portfolio_Project_2.ipynb)
-- [Відкрити в Google Colab] (https://colab.research.google.com/drive/1kONoesx5Jv98_tPU8zCJVmiGSyEr0UpQ?usp=sharing)
+- [Відкрити в Google Colab](https://colab.research.google.com/drive/1kONoesx5Jv98_tPU8zCJVmiGSyEr0UpQ?usp=sharing)
 - [Дашборд Tableau](https://public.tableau.com/views/ABtestsignificance/ABtest?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
